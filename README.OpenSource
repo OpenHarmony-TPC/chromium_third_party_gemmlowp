@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "gemmlowp",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "16e8662c34917be0065110bfcd9cc27d30f52fdf",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/gemmlowp.git@16e8662c34917be0065110bfcd9cc27d30f52fdf",
+        "Description": "第三方软件gemmlowp，低精度通用矩阵乘法库"
+    }
+]
